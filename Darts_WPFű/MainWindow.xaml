@@ -1,0 +1,28 @@
+﻿<Window x:Class="Darts_WPFű.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Darts_WPFű"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="1000">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="750" />
+        </Grid.ColumnDefinitions>
+        <StackPanel Grid.Column="0">
+            <Image x:Name="kep" Width="220"/>
+            <Label x:Name="nev" Content="Játékos neve" FontSize="24"/>
+            <Button VerticalAlignment="Bottom" Content="Betöltés" FontSize="20" Height="30" Width="220" Margin="10" Click="Betoltes"/>
+            <Button Content="Új játékos" FontSize="20" Height="30" Width="220" Margin="10" Click="uj"/>
+            <Button Content="Törlés" FontSize="20" Height="30" Width="220" Margin="10" Click="Torles"/>
+            <Button Content="Frissítés" FontSize="20" Height="30" Width="220" Margin="10" Click="Frissites"/>
+        </StackPanel>
+        <StackPanel Grid.Column="1">
+            <DataGrid x:Name="dataGrid" Height="584" SelectionChanged="dataGrid_SelectionChanged">
+                
+            </DataGrid>
+        </StackPanel>
+    </Grid>
+</Window>
